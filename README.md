@@ -17,7 +17,8 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
   <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="Pytest" />
-**</p>Programming & Databases**: Python · MySQL
+  
+**</p>****Programming & Databases**: Python · MySQL
 
 **Generative AI**: LLM Integration · Prompt Engineering · Prompt Testing · Tool Calling
 
@@ -32,11 +33,6 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 **Mobile Automation (Learning)**: Appium · ADB · UIAutomator2 · Android Testing
 **
 **Software & AI Testing**: Functional Testing · UI Testing · Test Case Design ·
-
-🚀 **Practice**
-- 🧪 Prompt Bench — Exploring prompt experimentation and LLM integration.
-- 🌐 Web Automation Testing — Automating web application workflows using Python, Playwright, and assertions.
-- 📱 Mobile Automation Testing — Developing skills in Android application automation using Python and Appium.
   
 🔨**Currently Working On**
 - 📱 Mobile Automation Testing — Developing skills in Android application automation using Python and Appium.
