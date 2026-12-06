@@ -1,4 +1,4 @@
-Hi, I'm Vamsi Krishna 👋
+**Hi, I'm Vamsi Krishna** 👋
 Software Testing & Automation | Generative AI | Web & Mobile Application Testing
 
 I am an Electronics and Communication Engineering graduate focused on software quality, test automation, and AI application development. I enjoy building Python automation scripts, experimenting with LLM-powered applications, and solving practical testing challenges.
