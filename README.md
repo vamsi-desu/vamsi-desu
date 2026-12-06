@@ -17,7 +17,7 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
   <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="Pytest" />
-</p>Programming & Databases: Python · MySQL
+**</p>Programming & Databases**: Python · MySQL
 
 **Generative AI**: LLM Integration · Prompt Engineering · Prompt Testing · Tool Calling
 
@@ -32,8 +32,8 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 **Mobile Automation (Learning)**: Appium · ADB · UIAutomator2 · Android Testing
 **
 **Software & AI Testing**: Functional Testing · UI Testing · Test Case Design · RAG Result Validation
-
-Machine Learning & Deep Learning: ML and DL Fundamentals · Classification · Image Segmentation
+**
+Machine Learning & Deep Learning**: ML and DL Fundamentals · Classification · Image Segmentation
 🚀 Projects & Practice
 - 🤖 Git RAG MCP Server — An MCP learning project integrating an LLM with GitHub, document retrieval, and QA servers for tool calling, test-case generation, and result validation.
 - 📚 Advanced RAG Application — Exploring document ingestion, vector embeddings, ChromaDB, hybrid retrieval with BM25, RRF, and structured data queries using SQLite.
