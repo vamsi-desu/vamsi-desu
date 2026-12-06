@@ -41,11 +41,13 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 - 💳 Online Payment Fraud Detection — Academic machine learning project focused on identifying fraudulent transactions.
 - 🧠 3D Brain Tumor Segmentation  — Academic deep learning project focused on medical image segmentation.
   
-🔨** **Currently Working On****
+🔨**Currently Working On**
 - 📱 Mobile Automation Testing — Developing skills in Android application automation using Python and Appium.
 - 🐍 Python Programming — Strengthening problem-solving, reusable functions, data structures, and exception handling.
-💡 Exploring
+  
+💡**Exploring**
 - LLM Evaluation · AI Agent Workflows · API Automation · Page Object Model · Test Automation Frameworks
+  
 📫 Connect
 <a href="https://github.com/vamsi-desu">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
