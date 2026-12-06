@@ -16,9 +16,10 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
   <img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge" alt="RAG" />
   <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="Pytest" />
-  
-**</p>****Programming & Databases**: Python · MySQL
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="Pytest" /> 
+</p>
+
+**Programming & Databases**: Python · MySQL
 
 **Generative AI**: LLM Integration · Prompt Engineering · Prompt Testing · Tool Calling
 
