@@ -31,7 +31,7 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 
 **Mobile Automation (Learning)**: Appium · ADB · UIAutomator2 · Android Testing
 **
-**Software & AI Testing**: Functional Testing · UI Testing · Test Case Design · RAG Result Validation
+**Software & AI Testing**: Functional Testing · UI Testing · Test Case Design ·
 
 🚀 **Projects & Practice**
 - 🤖 Git RAG MCP Server — An MCP learning project integrating an LLM with GitHub, document retrieval, and QA servers for tool calling, test-case generation, and result validation.
