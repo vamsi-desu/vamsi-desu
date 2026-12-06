@@ -36,7 +36,6 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
   
 🔨**Currently Working On**
 - 📱 Mobile Automation Testing — Developing skills in Android application automation using Python and Appium.
-- 🐍 Python Programming — Strengthening problem-solving, reusable functions, data structures, and exception handling.
   
 💡**Exploring**
 - LLM Evaluation · AI Agent Workflows · API Automation · Page Object Model · Test Automation Frameworks
