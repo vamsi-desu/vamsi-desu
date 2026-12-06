@@ -31,7 +31,7 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 **Web & Test Automation**: Playwright · Pytest · XPath · CSS Selectors · Assertions
 
 **Mobile Automation (Learning)**: Appium · ADB · UIAutomator2 · Android Testing
-**
+
 **Software & AI Testing**: Functional Testing · UI Testing · Test Case Design ·
   
 🔨**Currently Working On**
