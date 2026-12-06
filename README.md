@@ -6,7 +6,7 @@ I am currently working on mobile automation testing, with hands-on experience in
 
 I also have hands-on experience with Generative AI, LLM Integration, RAG, and Model Context Protocol (MCP). I'm passionate about exploring AI-powered automation, solving technical challenges, and building reliable testing solutions.
 
-🛠️ Tech Stack
+🛠️ **Tech Stack**
 <p>
   <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&perline=10" alt="Tech stack icons" />
 </p>
@@ -33,13 +33,10 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 **
 **Software & AI Testing**: Functional Testing · UI Testing · Test Case Design ·
 
-🚀 **Projects & Practice**
-- 🤖 Git RAG MCP Server — An MCP learning project integrating an LLM with GitHub, document retrieval, and QA servers for tool calling, test-case generation, and result validation.
-- 📚 Advanced RAG Application — Exploring document ingestion, vector embeddings, ChromaDB, hybrid retrieval with BM25, RRF, and structured data queries using SQLite.
+🚀 **Practice**
 - 🧪 Prompt Bench — Exploring prompt experimentation and LLM integration.
 - 🌐 Web Automation Testing — Automating web application workflows using Python, Playwright, and assertions.
-- 💳 Online Payment Fraud Detection — Academic machine learning project focused on identifying fraudulent transactions.
-- 🧠 3D Brain Tumor Segmentation  — Academic deep learning project focused on medical image segmentation.
+- 📱 Mobile Automation Testing — Developing skills in Android application automation using Python and Appium.
   
 🔨**Currently Working On**
 - 📱 Mobile Automation Testing — Developing skills in Android application automation using Python and Appium.
@@ -48,7 +45,7 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 💡**Exploring**
 - LLM Evaluation · AI Agent Workflows · API Automation · Page Object Model · Test Automation Frameworks
   
-📫 Connect
+📫 **Connect**
 
 <a href="https://github.com/vamsi-desu">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
