@@ -8,8 +8,9 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 
 🛠️ **Tech Stack**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscod,pycharme&perline=10" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode,pycharm&perline=10" alt="Tech stack icons" />
 </p>
+
 <p>
   <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge" alt="Generative AI" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&amp;logo=langchain&amp;logoColor=white" alt="LangChain" />
