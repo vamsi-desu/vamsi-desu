@@ -34,14 +34,14 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 **Software & AI Testing**: Functional Testing · UI Testing · Test Case Design · RAG Result Validation
 **
 Machine Learning & Deep Learning**: ML and DL Fundamentals · Classification · Image Segmentation
-🚀 Projects & Practice
+🚀 **Projects & Practice**
 - 🤖 Git RAG MCP Server — An MCP learning project integrating an LLM with GitHub, document retrieval, and QA servers for tool calling, test-case generation, and result validation.
 - 📚 Advanced RAG Application — Exploring document ingestion, vector embeddings, ChromaDB, hybrid retrieval with BM25, RRF, and structured data queries using SQLite.
 - 🧪 Prompt Bench — Exploring prompt experimentation and LLM integration.
 - 🌐 Web Automation Testing — Automating web application workflows using Python, Playwright, and assertions.
 - 💳 Online Payment Fraud Detection — Academic machine learning project focused on identifying fraudulent transactions.
 - 🧠 3D Brain Tumor Segmentation  — Academic deep learning project focused on medical image segmentation.
-🔨 Currently Working On
+🔨** Currently Working On**
 - 📱 Mobile Automation Testing — Developing skills in Android application automation using Python and Appium.
 - 🐍 Python Programming — Strengthening problem-solving, reusable functions, data structures, and exception handling.
 💡 Exploring
