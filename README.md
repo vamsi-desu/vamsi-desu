@@ -19,19 +19,19 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="Pytest" />
 </p>Programming & Databases: Python · MySQL
 
-Generative AI: LLM Integration · Prompt Engineering · Prompt Testing · Tool Calling
+**Generative AI**: LLM Integration · Prompt Engineering · Prompt Testing · Tool Calling
 
-RAG & Information Retrieval: Document Ingestion · Text Chunking · Embeddings · Vector Search · Hybrid Retrieval · BM25 · TF-IDF · Cosine Similarity · Reciprocal Rank Fusion (RRF)
+**RAG & Information Retrieva**l: Document Ingestion · Text Chunking · Embeddings · Vector Search · Hybrid Retrieval · BM25 · TF-IDF · Cosine Similarity · Reciprocal Rank Fusion (RRF) . Graph Rag
 
-MCP: Model Context Protocol · Client–Server Architecture · Custom MCP Tools · Resources · Prompts · Multi-Server Integration
+**MCP: Model Context Protocol** · Client–Server Architecture · Custom MCP Tools · Resources · Prompts · Multi-Server Integration
 
-AI Tools & Frameworks (Hands-on Learning): LangChain · LangGraph · ChromaDB · LiteLLM · OpenRouter · Ollama
+**AI Tools & Frameworks (Hands-on Learning)**: LangChain · LangGraph · ChromaDB · LiteLLM · OpenRouter · Ollama
 
-Web & Test Automation: Playwright · Pytest · XPath · CSS Selectors · Assertions
+**Web & Test Automation**: Playwright · Pytest · XPath · CSS Selectors · Assertions
 
-Mobile Automation (Learning): Appium · ADB · UIAutomator2 · Android Testing
-
-Software & AI Testing: Functional Testing · UI Testing · Test Case Design · API Response Validation · RAG Result Validation
+**Mobile Automation (Learning)**: Appium · ADB · UIAutomator2 · Android Testing
+**
+**Software & AI Testing**: Functional Testing · UI Testing · Test Case Design · RAG Result Validation
 
 Machine Learning & Deep Learning: ML and DL Fundamentals · Classification · Image Segmentation
 🚀 Projects & Practice
@@ -40,7 +40,7 @@ Machine Learning & Deep Learning: ML and DL Fundamentals · Classification · Im
 - 🧪 Prompt Bench — Exploring prompt experimentation and LLM integration.
 - 🌐 Web Automation Testing — Automating web application workflows using Python, Playwright, and assertions.
 - 💳 Online Payment Fraud Detection — Academic machine learning project focused on identifying fraudulent transactions.
-- 🧠 Brain Tumor Segmentation — Academic deep learning project focused on medical image segmentation.
+- 🧠 3D Brain Tumor Segmentation  — Academic deep learning project focused on medical image segmentation.
 🔨 Currently Working On
 - 📱 Mobile Automation Testing — Developing skills in Android application automation using Python and Appium.
 - 🐍 Python Programming — Strengthening problem-solving, reusable functions, data structures, and exception handling.
