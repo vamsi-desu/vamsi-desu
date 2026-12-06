@@ -8,7 +8,7 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
 
 🛠️ **Tech Stack**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&perline=10" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscod,pycharme&perline=10" alt="Tech stack icons" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Generative%20AI-412991?style=for-the-badge" alt="Generative AI" />
@@ -17,7 +17,6 @@ I also have hands-on experience with Generative AI, LLM Integration, RAG, and Mo
   <img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge" alt="Model Context Protocol" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge" alt="Playwright" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&amp;logo=pytest&amp;logoColor=white" alt="Pytest" /> 
-  <img src="https://skillicons.dev/icons?i=python,mysql,sqlite,git,github,vscode,pycharm&perline=10" alt="Tech stack icons" />
 </p>
 
 **Programming & Databases**: Python · MySQL
