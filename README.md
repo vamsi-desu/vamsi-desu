@@ -1,9 +1,11 @@
-**Hi, I'm Vamsi Krishna** 👋
-Software Testing & Automation | Generative AI | Web & Mobile Application Testing
+# Hi, I'm Vamsi Krishna 👋
 
-I am an Electronics and Communication Engineering graduate focused on software quality, test automation, and AI application development. I enjoy building Python automation scripts, experimenting with LLM-powered applications, and solving practical testing challenges.
+**Software Test Automation | Mobile & Web Automation | Generative AI**
 
-I'm currently working on mobile automation testing and strengthening my skills in Python, AI integration, and maintainable automation frameworks.
+I am currently working on mobile automation testing, with hands-on experience in Python, Playwright, and software test automation. I enjoy developing automation scripts, validating application functionality, and improving software quality.
+
+I also have hands-on experience with Generative AI, LLM Integration, RAG, and Model Context Protocol (MCP). I'm passionate about exploring AI-powered automation, solving technical challenges, and building reliable testing solutions.
+
 🛠️ Tech Stack
 <p>
   <img src="https://skillicons.dev/icons?i=python,mysql,sqlite,git,github,vscode&perline=10" alt="Tech stack icons" />
